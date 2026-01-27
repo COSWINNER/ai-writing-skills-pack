@@ -1,5 +1,5 @@
 ---
-name: trend-analysis
+name: ai-writing:trend-analysis
 description: 分析AI领域热点趋势，从多个数据源（GitHub、Hacker News、Reddit、知乎、技术文档）搜索资料，为用户提供3-5个热点方向选择。当用户需要进行热点分析或寻找写作灵感时使用。
 ---
 

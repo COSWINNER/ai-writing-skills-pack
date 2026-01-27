@@ -1,5 +1,5 @@
 ---
-name: draft-collaboration
+name: ai-writing:draft-collaboration
 description: 通过交互式对话挖掘用户想法，形成文章草稿骨架。支持快速模式（3-5轮对话）和深度模式（8-15轮对话），用户可随时说"够了"结束对话。当用户需要确定文章结构和内容框架时使用。
 ---
 

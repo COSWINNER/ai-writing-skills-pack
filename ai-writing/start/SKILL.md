@@ -1,5 +1,5 @@
 ---
-name: start
+name: ai-writing:start
 description: 创建或管理AI写作项目，初始化项目结构，引导用户开始写作流程。当用户想要开始新的AI技术文章写作项目，或继续现有项目时使用此skill。
 ---
 

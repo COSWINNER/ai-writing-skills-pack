@@ -1,5 +1,5 @@
 ---
-name: content-writing
+name: ai-writing:content-writing
 description: 根据草稿骨架和写作风格配置生成完整正文，全面丰富内容包括数据支撑、案例、代码示例、对比分析等。当用户需要将草稿扩写为完整文章时使用。
 ---
 

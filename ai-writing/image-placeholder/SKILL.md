@@ -1,5 +1,5 @@
 ---
-name: image-placeholder
+name: ai-writing:image-placeholder
 description: 分析文章内容，在合适位置插入Markdown注释格式的插图占位符，包含描述、宽高比、位置和优先级。当用户需要规划文章插图时使用。
 ---
 

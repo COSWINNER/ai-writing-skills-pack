@@ -1,5 +1,5 @@
 ---
-name: content-review
+name: ai-writing:content-review
 description: 两轮审查文章内容，检查事实性、逻辑性、可读性和AI味，自动修复小问题，重大问题提示用户确认。当用户需要审查和优化文章质量时使用。
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: topic-generation
+name: ai-writing:topic-generation
 description: 根据选定的热点方向深度搜索资料，生成3-5个具体选题方案，每个选题包含标题、描述、价值说明、目标读者、内容要点和参考资料。当用户需要将热点细化为具体选题时使用。
 ---
 
