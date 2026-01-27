@@ -3,6 +3,7 @@
   "created_at": "当前时间ISO格式",
   "updated_at": "当前时间ISO格式",
   "current_stage": "trend-analysis",
+  "workflow_mode": "full",
   "article_type": "",
   "target_audience": "",
   "selected_trend": null,
@@ -10,5 +11,14 @@
   "draft_mode": "",
   "estimated_word_count": "",
   "review_rounds_completed": 0,
+  "reader_testing": {
+    "completed": false,
+    "questions_tested": 0,
+    "critical_issues": 0,
+    "moderate_issues": 0,
+    "minor_issues": 0,
+    "user_decision": "",
+    "test_date": ""
+  },
   "images_needed": 0
 }
