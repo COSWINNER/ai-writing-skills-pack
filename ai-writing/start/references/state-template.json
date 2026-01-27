@@ -1,0 +1,14 @@
+{
+  "project_name": "用户输入的主题",
+  "created_at": "当前时间ISO格式",
+  "updated_at": "当前时间ISO格式",
+  "current_stage": "trend-analysis",
+  "article_type": "",
+  "target_audience": "",
+  "selected_trend": null,
+  "selected_topic": null,
+  "draft_mode": "",
+  "estimated_word_count": "",
+  "review_rounds_completed": 0,
+  "images_needed": 0
+}
