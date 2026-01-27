@@ -11,6 +11,13 @@
   "draft_mode": "",
   "estimated_word_count": "",
   "review_rounds_completed": 0,
+  "citation_validation": {
+    "total_citations": 0,
+    "verified": 0,
+    "replaced": 0,
+    "failed": 0,
+    "replacement_log": []
+  },
   "reader_testing": {
     "completed": false,
     "questions_tested": 0,

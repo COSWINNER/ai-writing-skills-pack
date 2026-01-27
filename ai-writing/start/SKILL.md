@@ -77,21 +77,31 @@ description: 创建或管理AI写作项目，初始化项目结构，引导用�
 ```
 ai-writing/
   config/
-    writing-style.md      # 写作风格配置（H-B-I-A模型）
-    review-standards.md   # 审查标准配置
+    writing-style.md        # 写作风格配置（H-B-I-A模型）
+    review-standards.md     # 审查标准配置
+    citation-validation.md  # 引用验证规范（来自content-review技能）
+    title-formulas.md       # 标题公式库（来自references目录）
   projects/
     {项目1}/
     {项目2}/
     ...
 ```
 
+**初始化配置文件**：
+- 复制references目录下的所有模板文件到config目录
+- 包括：writing-style.md, review-standards.md, title-formulas.md
+- 复制content-review技能的references/citation-validation.md到config目录
+- 确保所有配置文件都可访问
+
 配置文件模板在当前skill的references目录下。
 
 **完成标准**：
 ✅ ai-writing目录已创建
 ✅ config目录已创建
-✅ writing-style.md已创建
-✅ review-standards.md已创建
+✅ writing-style.md已创建（从references复制）
+✅ review-standards.md已创建（从references复制）
+✅ title-formulas.md已创建（从references复制）
+✅ citation-validation.md已创建（从content-review/references复制）
 ✅ projects目录已创建
 
 ## 创建新项目
