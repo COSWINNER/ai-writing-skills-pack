@@ -248,6 +248,50 @@ description: 通过交互式对话挖掘用户想法，形成文章草稿骨架�
 - 显示操作完成摘要
 - 继续对话或进入下一阶段
 
+### 5.6 预测试引导（测评类）
+
+**启用条件**: article_type = "review" 且 test_required = true
+
+**用户指导**：
+- 草稿骨架已生成！
+- 建议在正文编写前完成测试
+- 这样可以确保文章有真实的数据支撑
+
+**执行流程**：
+
+1. **显示测试计划摘要**
+   - 测评对象: {{review_target}}
+   - 测试维度: {{evaluation_dimensions}}
+   - 对比对象: {{comparison_targets}}
+   - 预计测试时长: {{estimated_test_duration}}
+
+2. **询问是否开始测试**
+   - AskUserQuestion: "是否现在开始预测试？"
+   - 选项: "现在开始" / "稍后进行" / "已测试完成"
+
+3. **分支处理**
+
+   **选项A - 现在开始**:
+   - 显示详细的测试指导
+   - 提供测试清单
+   - AskUserQuestion: "测试完成了吗？数据已收集？"
+   - 如果完成，记录测试数据到 state.json
+   - 设置 current_stage = "content-writing"
+
+   **选项B - 稍后进行**:
+   - 记录原因（如果提供）
+   - 设置 current_stage = "pretest"
+   - 提示: "完成测试后手动运行 /ai-writing:content-writing"
+
+   **选项C - 已测试完成**:
+   - AskUserQuestion: "请提供测试数据摘要（关键发现）"
+   - 记录测试数据到 state.json
+   - 设置 current_stage = "content-writing"
+
+4. **引导下一步**
+   - 显示测试状态摘要
+   - 引导运行 /ai-writing:content-writing
+
 ### 6. 更新状态
 **执行**：
 更新state.json的current_stage为"content-writing"，记录article_type、target_audience、estimated_word_count。
