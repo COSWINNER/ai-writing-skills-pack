@@ -26,6 +26,30 @@ description: 通过交互式对话挖掘用户想法，形成文章草稿骨架�
 **执行**：
 读取state.json和02-topics.md，理解用户选择的选题。
 
+### 1.5 类型识别与配置加载
+
+**用户指导**：
+- 正在识别文章类型...
+- 加载类型专属配置...
+
+**执行**：
+1. 读取 state.json，检查 article_type 字段
+2. 如果 article_type 为空：
+   - 读取 02-topics.md 分析关键词
+   - 自动推断类型或使用 AskUserQuestion 询问用户
+   - 提供选项：
+     - tutorial（实战教程型）
+     - review（工具测评型）
+     - comparison（技术对比型）
+     - analysis（深度解析型）
+     - practice（最佳实践型）
+   - 设置 article_type 到 state.json
+3. 加载类型配置：
+   - 读取 `references/types/_type-registry.md` 了解类型信息
+   - 读取 `references/types/{{article_type}}.md` 获取类型特定配置
+   - 如果类型配置不存在，降级到 `_base.md`
+4. 根据类型配置调整对话策略和模板选择
+
 ### 2. 确认选题和模式
 **用户指导**：
 - 首先确认选题和选择对话模式
