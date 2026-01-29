@@ -5,11 +5,27 @@
   "current_stage": "trend-analysis",
   "workflow_mode": "full",
   "article_type": "",
+  "article_subtype": "",
   "target_audience": "",
   "selected_trend": null,
   "selected_topic": null,
   "draft_mode": "",
   "estimated_word_count": "",
+  "interactive_mode": false,
+  "operation_phases": [],
+  "tutorial_specific": {
+    "preparation_checklist": [],
+    "operation_steps": [],
+    "case_study": {}
+  },
+  "pretest_mode": false,
+  "test_required": true,
+  "review_specific": {
+    "evaluation_framework": {},
+    "comparison_targets": [],
+    "testing_plan": {},
+    "test_data": {}
+  },
   "review_rounds_completed": 0,
   "citation_validation": {
     "total_citations": 0,
