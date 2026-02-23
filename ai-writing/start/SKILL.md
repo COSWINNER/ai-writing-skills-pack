@@ -173,7 +173,7 @@ ai-writing/
      当前阶段: {current_stage}
 
      进度可视化：
-     [✓ 热点分析] [✓ 选题生成] [→ 草稿共创] [ 正文编写] [ 内容审查] [ 读者测试] [ 配图插入]
+     [✓ 热点分析] [✓ 选题生成] [→ 草稿共创] [ 正文编写] [ 标题编写] [ 内容审查] [ 读者测试] [ 配图插入]
      ```
 
 5. **引导下一步**
@@ -185,6 +185,7 @@ ai-writing/
 - `topic-generation`: 运行 `/ai-writing:topic-generation` 开始选题生成
 - `draft-collaboration`: 运行 `/ai-writing:draft-collaboration` 开始草稿共创
 - `content-writing`: 运行 `/ai-writing:content-writing` 开始正文编写
+- `title-writing`: 运行 `/ai-writing:title-writing` 开始标题编写
 - `content-review`: 运行 `/ai-writing:content-review` 开始内容审查
 - `reader-testing`: 运行 `/ai-writing:reader-testing` 开始读者测试
 - `image-placeholder`: 运行 `/ai-writing:image-placeholder` 开始配图规划
@@ -224,7 +225,7 @@ ai-writing/
 ```
 ✅ 项目"{project_name}"已创建！
 
-当前进度：[→ 热点分析] [ 选题生成] [ 草稿共创] [ 正文编写] [ 内容审查] [ 读者测试] [ 配图插入]
+当前进度：[→ 热点分析] [ 选题生成] [ 草稿共创] [ 正文编写] [ 标题编写] [ 内容审查] [ 读者测试] [ 配图插入]
 
 建议操作：
 运行 `/ai-writing:trend-analysis` 开始热点分析，寻找写作方向
@@ -234,7 +235,7 @@ ai-writing/
 ```
 ✅ 项目"{project_name}"已创建！（快速模式）
 
-当前进度：[⊘ 热点分析] [→ 选题生成] [ 草稿共创] [ 正文编写] [ 内容审查] [ 读者测试] [ 配图插入]
+当前进度：[⊘ 热点分析] [→ 选题生成] [ 草稿共创] [ 正文编写] [ 标题编写] [ 内容审查] [ 读者测试] [ 配图插入]
 
 建议操作：
 运行 `/ai-writing:topic-generation` 直接开始选题

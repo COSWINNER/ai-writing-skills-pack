@@ -58,11 +58,11 @@ description: 根据草稿骨架和写作风格配置生成完整正文，全面�
 
 ### 9. 更新状态
 
-更新state.json的current_stage为"content-review"。
+更新state.json的current_stage为"title-writing"。
 
 ### 10. 输出统计
 
-显示字数、章节数、代码示例数、数据引用数，引导运行`/ai-writing:content-review`
+显示字数、章节数、代码示例数、数据引用数，引导运行`/ai-writing:title-writing`
 
 ## 完成标准
 
@@ -72,18 +72,18 @@ description: 根据草稿骨架和写作风格配置生成完整正文，全面�
 ✅ 已添加对比分析、趋势预测、最佳实践
 ✅ 已应用写作风格配置（H-B-I-A模型）
 ✅ 字数符合预期（误差±10%内）
-✅ state.json已更新current_stage为"content-review"
+✅ state.json已更新current_stage为"title-writing"
 
 ## 下一步引导
 
 **进度可视化**：
 ```
 当前项目: {project_name}
-进度: [✓ 热点分析] [✓ 选题生成] [✓ 草稿共创] [✓ 正文编写] [→ 内容审查] [ 读者测试] [ 配图插入]
+进度: [✓ 热点分析] [✓ 选题生成] [✓ 草稿共创] [✓ 正文编写] [→ 标题编写] [ 内容审查] [ 读者测试] [ 配图插入]
 ```
 
 **建议操作**：
-运行 `/ai-writing:content-review` 开始两轮内容审查（事实逻辑 + 风格可读性）
+运行 `/ai-writing:title-writing` 开始标题编写，为文章选定最吸引人的标题
 
 **可选操作**：
 - 想修改某章节？
